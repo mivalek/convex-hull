@@ -1,0 +1,18 @@
+:root {
+  --bg: #364156; /* #282c34; */
+}
+
+#canvas-container {
+  height: 100dvh;
+  width: 100dvw;
+  background: var(--bg);
+}
+
+#instruction {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  font-family: Arial;
+  padding: 1rem;
+}
